@@ -31,6 +31,10 @@ export default function Footer() {
 					</Link>
 					<p className="mt-4 max-w-sm text-sm leading-6 text-slate-300">{company.summary}</p>
 					<p className="mt-4 text-xs font-semibold tracking-[0.18em] text-sky-300">{company.tagline}</p>
+					<div className="mt-6">
+						<h2 className="text-xs font-bold tracking-[0.18em] text-white/60">OFFICE</h2>
+						<address className="mt-3 max-w-sm text-sm not-italic leading-6 text-slate-300">{company.address}</address>
+					</div>
 				</div>
 				<Column title="COMPANY">
 					<FooterLink to="/about">About</FooterLink>

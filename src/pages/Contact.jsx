@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import InquiryForm from "@/components/InquiryForm";
 import PageHero, { SectionPhoto } from "@/components/PageHero";
-import { pageImages, services } from "@/data/site";
+import { company, pageImages, services } from "@/data/site";
 
 const topics = [
 	{ value: "", label: "Select a topic" },
@@ -38,6 +38,10 @@ export default function Contact() {
 							For a scoped estimate, use <Link to="/quote" className="font-bold text-[#1563d6]">Get a Quote</Link>.
 						</li>
 					</ul>
+					<h2 className="mt-8 text-2xl font-extrabold">Office</h2>
+					<address className="mt-4 rounded-2xl bg-white p-4 text-sm not-italic leading-6 text-[#3d516c] shadow-sm">
+						{company.address}
+					</address>
 				</div>
 				<InquiryForm
 					id="contact-form"
