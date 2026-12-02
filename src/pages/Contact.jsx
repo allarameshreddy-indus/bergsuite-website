@@ -39,8 +39,18 @@ export default function Contact() {
 						</li>
 					</ul>
 					<h2 className="mt-8 text-2xl font-extrabold">Office</h2>
-					<address className="mt-4 rounded-2xl bg-white p-4 text-sm not-italic leading-6 text-[#3d516c] shadow-sm">
-						{company.address}
+					<address className="mt-4 space-y-2 rounded-2xl bg-white p-4 text-sm not-italic leading-6 text-[#3d516c] shadow-sm">
+						<p>{company.address}</p>
+						<p>
+							<a href={`tel:${company.phone}`} className="font-bold text-[#1563d6]">
+								{company.phone}
+							</a>
+						</p>
+						<p>
+							<a href={`mailto:${company.email}`} className="font-bold text-[#1563d6]">
+								{company.email}
+							</a>
+						</p>
 					</address>
 				</div>
 				<InquiryForm

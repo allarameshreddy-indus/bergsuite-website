@@ -3,6 +3,8 @@ export const company = {
 	short: "Bergsuite",
 	tagline: "INNOVATION · TECHNOLOGY · PEOPLE",
 	address: "Level 1, Spacion Towers, 2 & 5, next to The Westin Hotel Road, Vittal Rao Nagar, HITEC City, Hyderabad, Telangana 500081",
+	phone: "8991000925",
+	email: "info@bergsuiteinfo.com",
 	summary:
 		"Bergsuite Infotech Pvt Ltd is a product and consulting company that helps businesses and institutions accelerate growth with AI, Data, Cloud and modern digital solutions.",
 };
